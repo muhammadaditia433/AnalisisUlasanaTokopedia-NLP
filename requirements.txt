@@ -1,0 +1,10 @@
+streamlit
+pandas
+tensorflow
+scikit-learn
+matplotlib
+seaborn
+wordcloud
+plotly
+openpyxl
+numpy
